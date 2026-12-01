@@ -127,7 +127,7 @@
             </div>
         </a>
         <div class="d-flex align-items-center gap-3">
-            <span class="text-muted small d-none d-md-block">Report Date: 2026-11-01</span>
+            <span class="text-muted small d-none d-md-block">Report Date: 2026-12-01</span>
             <a href="index.html" class="btn btn-outline-secondary btn-sm"><i class="bi bi-arrow-left"></i> Back</a>
         </div>
     </div>
@@ -345,7 +345,7 @@
             // --- Chart.js Integration ---
             var ctx = document.getElementById('trendChart');
             if (ctx) {
-                var chartData = {"labels": ["2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-11", "2024-12"], "wr": [41.4, 56.2, 47.0, 41.2, 55.1, 56.3, 21.9, 47.9, 39.5, 32.3, 31.9, 35.5], "roi": [0.87, 2.49, 1.79, 0.49, 1.93, 2.52, -2.2, 0.18, 0.08, -0.73, -0.97, -0.4], "grpA_roi": [1.33, 3.11, 1.88, -0.24, 2.96, 2.74, -1.77, -0.58, 0.25, 1.04, -0.09, -0.01], "rank_roi": {"Rank 1": [1.37, 1.43, 0.93, 0.96, 3.61, 1.89, -0.14, -0.5, -0.06, 1.81, -0.03, -1.61], "Rank 2": [0.17, 2.81, 2.56, 1.69, 3.27, 4.4, -2.1, -1.38, 0.82, 0.24, -0.31, 1.07], "Rank 3": [2.4, 5.09, 2.13, -3.37, 2.15, 1.92, -3.06, 0.14, -0.01, 1.06, 0.08, 0.5], "Rank 4": [0.44, 4.02, 1.25, -0.47, 1.03, 4.46, -3.14, -0.62, -0.42, 0.86, -5.39, -0.47], "Rank 5": [1.38, 0.2, 2.47, -0.72, 1.15, 1.65, -2.18, 0.99, -1.75, -2.44, 1.19, -0.51]}, "rank_wr": {"Rank 1": [42.9, 50.0, 40.0, 45.0, 68.8, 52.6, 33.3, 45.5, 40.0, 52.6, 33.3, 31.8], "Rank 2": [38.1, 58.3, 50.0, 45.0, 61.9, 73.7, 23.8, 45.5, 45.0, 36.8, 33.3, 40.9], "Rank 3": [54.5, 75.0, 47.6, 10.0, 57.1, 57.9, 14.3, 40.9, 40.0, 47.4, 38.1, 36.4], "Rank 4": [40.9, 66.7, 42.1, 30.0, 47.6, 68.4, 14.3, 45.5, 30.0, 42.1, 28.6, 36.4], "Rank 5": [45.5, 41.7, 52.4, 30.0, 52.4, 47.4, 23.8, 52.4, 25.0, 26.3, 47.6, 36.4]}};
+                var chartData = {"labels": ["2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-11", "2024-12"], "wr": [41.4, 56.2, 47.0, 41.2, 55.1, 56.3, 21.9, 47.9, 39.5, 32.3, 31.9, 35.5], "roi": [0.87, 2.49, 1.79, 0.49, 1.93, 2.52, -2.2, 0.18, 0.08, -0.73, -0.97, -0.4], "grpA_roi": [1.33, 3.11, 1.88, -0.24, 2.96, 2.74, -1.77, -0.58, 0.25, 1.04, -0.09, -0.01], "rank_roi": {"Rank 1": [1.37, 1.43, 0.93, 0.96, 3.61, 1.89, -0.14, -0.5, -0.06, 1.81, -0.03, -1.61], "Rank 2": [0.17, 2.81, 2.56, 1.69, 3.27, 4.4, -2.1, -1.38, 0.82, 0.24, -0.31, 1.07], "Rank 3": [2.4, 5.09, 2.13, -3.37, 2.15, 1.92, -3.06, 0.14, -0.01, 1.06, 0.08, 0.5], "Rank 4": [0.44, 4.02, 1.25, -0.47, 1.03, 4.46, -3.14, -0.62, -0.42, 0.85, -5.39, -0.47], "Rank 5": [1.38, 0.2, 2.47, -0.72, 1.15, 1.65, -2.18, 0.99, -1.76, -2.44, 1.19, -0.51]}, "rank_wr": {"Rank 1": [42.9, 50.0, 40.0, 45.0, 68.8, 52.6, 33.3, 45.5, 40.0, 52.6, 33.3, 31.8], "Rank 2": [38.1, 58.3, 50.0, 45.0, 61.9, 73.7, 23.8, 45.5, 45.0, 36.8, 33.3, 40.9], "Rank 3": [54.5, 75.0, 47.6, 10.0, 57.1, 57.9, 14.3, 40.9, 40.0, 47.4, 38.1, 36.4], "Rank 4": [40.9, 66.7, 42.1, 30.0, 47.6, 68.4, 14.3, 45.5, 30.0, 42.1, 28.6, 36.4], "Rank 5": [45.5, 41.7, 52.4, 30.0, 52.4, 47.4, 23.8, 52.4, 25.0, 26.3, 47.6, 36.4]}};
                 new Chart(ctx, {
                     type: 'line',
                     data: {
@@ -9332,10 +9332,10 @@
       <td>Unknown</td>
       <td>185.50</td>
       <td>0.00</td>
-      <td><span style='color:#198754;font-weight:600;'>184.75</span></td>
-      <td><span style='color:#198754;font-weight:600;'>141.74</span></td>
-      <td>176.66</td>
-      <td><span style='color:#198754;font-weight:bold;'>-4.76%</span></td>
+      <td><span style='color:#198754;font-weight:600;'>183.15</span></td>
+      <td><span style='color:#198754;font-weight:600;'>140.14</span></td>
+      <td>176.74</td>
+      <td><span style='color:#198754;font-weight:bold;'>-4.72%</span></td>
       <td>12</td>
       <td>停損出場 (-5%)</td>
       <td>Closed</td>
@@ -9434,8 +9434,8 @@
       <td>Unknown</td>
       <td>93.80</td>
       <td>0.00</td>
-      <td><span style='color:#dc3545;font-weight:600;'>95.1</span></td>
-      <td><span style='color:#198754;font-weight:600;'>89.7</span></td>
+      <td><span style='color:#198754;font-weight:600;'>93.29</span></td>
+      <td><span style='color:#198754;font-weight:600;'>87.89</span></td>
       <td>104.00</td>
       <td><span style='color:#dc3545;font-weight:bold;'>10.87%</span></td>
       <td>8</td>
@@ -9553,10 +9553,10 @@
       <td>Unknown</td>
       <td>182.00</td>
       <td>0.00</td>
-      <td><span style='color:#198754;font-weight:600;'>179.75</span></td>
-      <td><span style='color:#198754;font-weight:600;'>139.24</span></td>
-      <td>199.32</td>
-      <td><span style='color:#dc3545;font-weight:bold;'>9.52%</span></td>
+      <td><span style='color:#198754;font-weight:600;'>178.15</span></td>
+      <td><span style='color:#198754;font-weight:600;'>137.64</span></td>
+      <td>199.16</td>
+      <td><span style='color:#dc3545;font-weight:bold;'>9.43%</span></td>
       <td>4</td>
       <td>停利出場 (+10%)</td>
       <td>Closed</td>
@@ -9604,8 +9604,8 @@
       <td>Unknown</td>
       <td>93.20</td>
       <td>0.00</td>
-      <td><span style='color:#dc3545;font-weight:600;'>102.1</span></td>
-      <td><span style='color:#198754;font-weight:600;'>87.0</span></td>
+      <td><span style='color:#dc3545;font-weight:600;'>100.29</span></td>
+      <td><span style='color:#198754;font-weight:600;'>85.19</span></td>
       <td>104.00</td>
       <td><span style='color:#dc3545;font-weight:bold;'>11.59%</span></td>
       <td>9</td>
@@ -9808,10 +9808,10 @@
       <td>Unknown</td>
       <td>187.00</td>
       <td>0.00</td>
-      <td><span style='color:#198754;font-weight:600;'>180.25</span></td>
-      <td><span style='color:#198754;font-weight:600;'>144.24</span></td>
-      <td>178.09</td>
-      <td><span style='color:#198754;font-weight:bold;'>-4.77%</span></td>
+      <td><span style='color:#198754;font-weight:600;'>178.65</span></td>
+      <td><span style='color:#198754;font-weight:600;'>142.64</span></td>
+      <td>178.17</td>
+      <td><span style='color:#198754;font-weight:bold;'>-4.72%</span></td>
       <td>14</td>
       <td>停損出場 (-5%)</td>
       <td>Closed</td>
@@ -9842,10 +9842,10 @@
       <td>Unknown</td>
       <td>186.00</td>
       <td>0.00</td>
-      <td><span style='color:#198754;font-weight:600;'>173.75</span></td>
-      <td><span style='color:#198754;font-weight:600;'>145.24</span></td>
-      <td>177.14</td>
-      <td><span style='color:#198754;font-weight:bold;'>-4.76%</span></td>
+      <td><span style='color:#198754;font-weight:600;'>172.15</span></td>
+      <td><span style='color:#198754;font-weight:600;'>143.64</span></td>
+      <td>177.22</td>
+      <td><span style='color:#198754;font-weight:bold;'>-4.72%</span></td>
       <td>15</td>
       <td>停損出場 (-5%)</td>
       <td>Closed</td>
@@ -10046,10 +10046,10 @@
       <td>Unknown</td>
       <td>176.50</td>
       <td>0.00</td>
-      <td><span style='color:#dc3545;font-weight:600;'>179.25</span></td>
-      <td><span style='color:#198754;font-weight:600;'>155.24</span></td>
-      <td>193.27</td>
-      <td><span style='color:#dc3545;font-weight:bold;'>9.5%</span></td>
+      <td><span style='color:#dc3545;font-weight:600;'>177.65</span></td>
+      <td><span style='color:#198754;font-weight:600;'>153.64</span></td>
+      <td>193.11</td>
+      <td><span style='color:#dc3545;font-weight:bold;'>9.41%</span></td>
       <td>2</td>
       <td>停利出場 (+10%)</td>
       <td>Closed</td>
@@ -10216,10 +10216,10 @@
       <td>Unknown</td>
       <td>174.00</td>
       <td>0.00</td>
-      <td><span style='color:#dc3545;font-weight:600;'>180.25</span></td>
-      <td><span style='color:#198754;font-weight:600;'>155.74</span></td>
-      <td>190.52</td>
-      <td><span style='color:#dc3545;font-weight:bold;'>9.5%</span></td>
+      <td><span style='color:#dc3545;font-weight:600;'>178.65</span></td>
+      <td><span style='color:#198754;font-weight:600;'>154.14</span></td>
+      <td>190.36</td>
+      <td><span style='color:#dc3545;font-weight:bold;'>9.4%</span></td>
       <td>3</td>
       <td>停利出場 (+10%)</td>
       <td>Closed</td>
@@ -12783,10 +12783,10 @@
       <td>Unknown</td>
       <td>167.50</td>
       <td>0.00</td>
-      <td><span style='color:#198754;font-weight:600;'>155.75</span></td>
-      <td><span style='color:#dc3545;font-weight:600;'>176.75</span></td>
-      <td>183.37</td>
-      <td><span style='color:#dc3545;font-weight:bold;'>9.48%</span></td>
+      <td><span style='color:#198754;font-weight:600;'>154.15</span></td>
+      <td><span style='color:#dc3545;font-weight:600;'>175.15</span></td>
+      <td>183.21</td>
+      <td><span style='color:#dc3545;font-weight:bold;'>9.38%</span></td>
       <td>17</td>
       <td>停利出場 (+10%)</td>
       <td>Closed</td>
@@ -14449,8 +14449,8 @@
       <td>Unknown</td>
       <td>160.50</td>
       <td>0.00</td>
-      <td><span style='color:#198754;font-weight:600;'>158.75</span></td>
-      <td><span style='color:#198754;font-weight:600;'>155.75</span></td>
+      <td><span style='color:#198754;font-weight:600;'>157.15</span></td>
+      <td><span style='color:#198754;font-weight:600;'>154.15</span></td>
       <td>146.50</td>
       <td><span style='color:#198754;font-weight:bold;'>-8.72%</span></td>
       <td>3</td>
@@ -14636,8 +14636,8 @@
       <td>Unknown</td>
       <td>159.00</td>
       <td>0.00</td>
-      <td><span style='color:#198754;font-weight:600;'>148.25</span></td>
-      <td><span style='color:#198754;font-weight:600;'>157.75</span></td>
+      <td><span style='color:#198754;font-weight:600;'>146.65</span></td>
+      <td><span style='color:#198754;font-weight:600;'>156.15</span></td>
       <td>146.50</td>
       <td><span style='color:#198754;font-weight:bold;'>-7.86%</span></td>
       <td>4</td>
@@ -14704,10 +14704,10 @@
       <td>Unknown</td>
       <td>570.00</td>
       <td>0.00</td>
-      <td><span style='color:#198754;font-weight:600;'>539.21</span></td>
-      <td><span style='color:#198754;font-weight:600;'>558.21</span></td>
-      <td>542.29</td>
-      <td><span style='color:#198754;font-weight:bold;'>-4.86%</span></td>
+      <td><span style='color:#198754;font-weight:600;'>533.26</span></td>
+      <td><span style='color:#198754;font-weight:600;'>552.26</span></td>
+      <td>542.59</td>
+      <td><span style='color:#198754;font-weight:bold;'>-4.81%</span></td>
       <td>2</td>
       <td>停損出場 (-5%)</td>
       <td>Closed</td>
@@ -14891,8 +14891,8 @@
       <td>Unknown</td>
       <td>156.00</td>
       <td>0.00</td>
-      <td><span style='color:#198754;font-weight:600;'>144.75</span></td>
-      <td><span style='color:#dc3545;font-weight:600;'>164.75</span></td>
+      <td><span style='color:#198754;font-weight:600;'>143.15</span></td>
+      <td><span style='color:#dc3545;font-weight:600;'>163.15</span></td>
       <td>146.50</td>
       <td><span style='color:#198754;font-weight:bold;'>-6.09%</span></td>
       <td>5</td>
@@ -15571,10 +15571,10 @@
       <td>Unknown</td>
       <td>524.00</td>
       <td>0.00</td>
-      <td><span style='color:#198754;font-weight:600;'>493.21</span></td>
-      <td><span style='color:#dc3545;font-weight:600;'>554.21</span></td>
-      <td>574.82</td>
-      <td><span style='color:#dc3545;font-weight:bold;'>9.7%</span></td>
+      <td><span style='color:#198754;font-weight:600;'>487.26</span></td>
+      <td><span style='color:#dc3545;font-weight:600;'>548.26</span></td>
+      <td>574.23</td>
+      <td><span style='color:#dc3545;font-weight:bold;'>9.59%</span></td>
       <td>4</td>
       <td>停利出場 (+10%)</td>
       <td>Closed</td>
@@ -15877,10 +15877,10 @@
       <td>Unknown</td>
       <td>551.00</td>
       <td>0.00</td>
-      <td><span style='color:#198754;font-weight:600;'>527.21</span></td>
-      <td><span style='color:#198754;font-weight:600;'>545.21</span></td>
-      <td>524.24</td>
-      <td><span style='color:#198754;font-weight:bold;'>-4.86%</span></td>
+      <td><span style='color:#198754;font-weight:600;'>521.26</span></td>
+      <td><span style='color:#198754;font-weight:600;'>539.26</span></td>
+      <td>524.54</td>
+      <td><span style='color:#198754;font-weight:bold;'>-4.8%</span></td>
       <td>2</td>
       <td>停損出場 (-5%)</td>
       <td>Closed</td>
@@ -16404,10 +16404,10 @@
       <td>Unknown</td>
       <td>520.00</td>
       <td>0.00</td>
-      <td><span style='color:#dc3545;font-weight:600;'>554.21</span></td>
-      <td><span style='color:#dc3545;font-weight:600;'>539.21</span></td>
-      <td>570.42</td>
-      <td><span style='color:#dc3545;font-weight:bold;'>9.7%</span></td>
+      <td><span style='color:#dc3545;font-weight:600;'>548.26</span></td>
+      <td><span style='color:#dc3545;font-weight:600;'>533.26</span></td>
+      <td>569.83</td>
+      <td><span style='color:#dc3545;font-weight:bold;'>9.58%</span></td>
       <td>8</td>
       <td>停利出場 (+10%)</td>
       <td>Closed</td>
@@ -22660,10 +22660,10 @@
       <td>Unknown</td>
       <td>144.00</td>
       <td>0.00</td>
-      <td><span style='color:#dc3545;font-weight:600;'>144.55</span></td>
-      <td><span style='color:#198754;font-weight:600;'>131.55</span></td>
-      <td>137.27</td>
-      <td><span style='color:#198754;font-weight:bold;'>-4.67%</span></td>
+      <td><span style='color:#198754;font-weight:600;'>142.95</span></td>
+      <td><span style='color:#198754;font-weight:600;'>129.95</span></td>
+      <td>137.35</td>
+      <td><span style='color:#198754;font-weight:bold;'>-4.62%</span></td>
       <td>2</td>
       <td>停損出場 (-5%)</td>
       <td>Closed</td>
@@ -28780,10 +28780,10 @@
       <td>Unknown</td>
       <td>145.50</td>
       <td>0.00</td>
-      <td><span style='color:#198754;font-weight:600;'>120.05</span></td>
-      <td><span style='color:#198754;font-weight:600;'>119.05</span></td>
-      <td>138.70</td>
-      <td><span style='color:#198754;font-weight:bold;'>-4.68%</span></td>
+      <td><span style='color:#198754;font-weight:600;'>118.45</span></td>
+      <td><span style='color:#198754;font-weight:600;'>117.45</span></td>
+      <td>138.78</td>
+      <td><span style='color:#198754;font-weight:bold;'>-4.62%</span></td>
       <td>4</td>
       <td>停損出場 (-5%)</td>
       <td>Closed</td>
@@ -38334,10 +38334,10 @@
       <td>Unknown</td>
       <td>398.00</td>
       <td>0.00</td>
-      <td><span style='color:#dc3545;font-weight:600;'>426.71</span></td>
-      <td><span style='color:#dc3545;font-weight:600;'>432.21</span></td>
-      <td>435.87</td>
-      <td><span style='color:#dc3545;font-weight:bold;'>9.52%</span></td>
+      <td><span style='color:#dc3545;font-weight:600;'>420.76</span></td>
+      <td><span style='color:#dc3545;font-weight:600;'>426.26</span></td>
+      <td>435.28</td>
+      <td><span style='color:#dc3545;font-weight:bold;'>9.37%</span></td>
       <td>10</td>
       <td>停利出場 (+10%)</td>
       <td>Closed</td>
