@@ -1,7 +1,7 @@
 # VTI Vanguard Total Stock Market ETF — ETF Intelligence Report
 
 - 資料日期：2026-10-31
-- 產生時間：2026-12-01T22:08:21+08:00
+- 產生時間：2026-12-02T22:18:17+08:00
 - 來源：Vanguard 官方 profile / portfolio-holding API
 - 費用率：0.03%
 

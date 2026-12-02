@@ -1,35 +1,35 @@
 # 00646 元大S&P500 — ETF Intelligence Report
 
-- 資料日期：2026-11-30
-- 產生時間：2026-12-01T22:08:13+08:00
+- 資料日期：2026-12-01
+- 產生時間：2026-12-02T22:18:08+08:00
 - 資料品質：official
 - 來源：元大標普500證券投資信託基金 官方持股資料
 
 ## 摘要
 
-00646 元大S&P500 官方資料顯示股票持股 503 檔，股票權重合計約 98.08%，最大持股 AAPL UQ APPLE INC 8.02%，前十大權重 36.24%，HHI 約 0.0197，等效持股數約 50.70 檔。 另有期貨部位約 1.80%，解讀股票權重時需一併留意。
+00646 元大S&P500 官方資料顯示股票持股 504 檔，股票權重合計約 98.34%，最大持股 AAPL UQ APPLE INC 7.89%，前十大權重 36.27%，HHI 約 0.0196，等效持股數約 51.03 檔。 另有期貨部位約 1.80%，解讀股票權重時需一併留意。
 
 ## 集中度指標
 
-- 成分股檔數：503
-- 股票權重合計：98.08%
+- 成分股檔數：504
+- 股票權重合計：98.34%
 - 期貨權重合計：1.80%
-- 前 10 大權重：36.24%
-- HHI：0.0197
-- 等效持股數：50.70
+- 前 10 大權重：36.27%
+- HHI：0.0196
+- 等效持股數：51.03
 
 ## 前十大成分股
 
-1. AAPL UQ APPLE INC — 8.02%
-2. NVDA UQ NVIDIA CORP — 5.73%
-3. MSFT UQ MICROSOFT CORP — 5.61%
-4. AMZN UQ AMAZON.COM INC — 3.94%
-5. GOOGL UQ ALPHABET INC-CL A — 2.69%
-6. AVGO UQ BROADCOM INC — 2.39%
-7. META UQ META PLATFORMS INC-CLASS A — 2.17%
-8. GOOG UQ ALPHABET INC-CL C — 2.15%
-9. TSLA UQ TESLA INC — 1.81%
-10. LLY UN ELI LILLY & CO — 1.73%
+1. AAPL UQ APPLE INC — 7.89%
+2. NVDA UQ NVIDIA CORP — 5.84%
+3. MSFT UQ MICROSOFT CORP — 5.44%
+4. AMZN UQ AMAZON.COM INC — 3.97%
+5. GOOGL UQ ALPHABET INC-CL A — 2.71%
+6. AVGO UQ BROADCOM INC — 2.51%
+7. META UQ META PLATFORMS INC-CLASS A — 2.20%
+8. GOOG UQ ALPHABET INC-CL C — 2.17%
+9. TSLA UQ TESLA INC — 1.84%
+10. LLY UN ELI LILLY & CO — 1.70%
 
 ## Gideon 觀察
 
