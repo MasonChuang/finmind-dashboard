@@ -1,39 +1,39 @@
 # 00645 富邦日本 — ETF Intelligence Report
 
-- 資料日期：2026-12-02
-- 產生時間：2026-12-02T22:18:10+08:00
+- 資料日期：2026-12-03
+- 產生時間：2026-12-03T22:05:54+08:00
 - 資料品質：official
 - 來源：富邦日本東証證券投資信託基金 官方持股資料
 
 ## 摘要
 
-00645 富邦日本 官方資料顯示股票持股 1037 檔，股票權重合計約 91.09%，最大持股 8306 JP Mitsubishi UFJ Financial Group Inc 3.42%，前十大權重 22.04%，HHI 約 0.0083，等效持股數約 120.12 檔。 另有期貨部位約 8.80%，解讀股票權重時需一併留意。
+00645 富邦日本 官方資料顯示股票持股 1037 檔，股票權重合計約 90.92%，最大持股 8306 JP Mitsubishi UFJ Financial Group Inc 3.42%，前十大權重 22.01%，HHI 約 0.0083，等效持股數約 120.53 檔。 另有期貨部位約 8.79%，解讀股票權重時需一併留意。
 
 ## 集中度指標
 
 - 成分股檔數：1037
-- 股票權重合計：91.09%
-- 期貨權重合計：8.80%
-- 前 10 大權重：22.04%
+- 股票權重合計：90.92%
+- 期貨權重合計：8.79%
+- 前 10 大權重：22.01%
 - HHI：0.0083
-- 等效持股數：120.12
+- 等效持股數：120.53
 
 ## 前十大成分股
 
 1. 8306 JP Mitsubishi UFJ Financial Group Inc — 3.42%
-2. 7203 JP Toyota Motor Corp — 2.80%
-3. 6758 JP Sony Corp — 2.41%
-4. 6501 JP Hitachi Ltd — 2.36%
-5. 6098 JP Recruit Holdings Co Ltd — 2.30%
-6. 8316 JP Sumitomo Mitsui Financial Group Inc — 2.26%
+2. 7203 JP Toyota Motor Corp — 2.78%
+3. 6501 JP Hitachi Ltd — 2.40%
+4. 6758 JP Sony Corp — 2.38%
+5. 8316 JP Sumitomo Mitsui Financial Group Inc — 2.24%
+6. 6098 JP Recruit Holdings Co Ltd — 2.19%
 7. 8411 JP Mizuho Financial Group Inc — 1.84%
-8. 8058 JP Mitsubishi Corp — 1.59%
-9. 8035 JP Tokyo Electron Ltd — 1.54%
-10. 6857 JP ADVANTEST CORP — 1.52%
+8. 8058 JP Mitsubishi Corp — 1.60%
+9. 6857 JP ADVANTEST CORP — 1.59%
+10. 8035 JP Tokyo Electron Ltd — 1.58%
 
 ## Gideon 觀察
 
-- [info] 官方資料含期貨部位約 8.80%。
+- [info] 官方資料含期貨部位約 8.79%。
 - 後續累積歷史快照後，再判斷成分股與集中度是否有持續性變化。
 - 日本市場曝險；官方頁顯示本基金採匯率避險，並可能以期貨輔助追蹤，需同時觀察日股與日圓/台幣避險成本。
 
