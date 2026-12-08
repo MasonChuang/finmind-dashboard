@@ -1,35 +1,35 @@
 # 00709 富邦歐洲 — ETF Intelligence Report
 
-- 資料日期：2026-12-04
-- 產生時間：2026-12-07T22:07:29+08:00
+- 資料日期：2026-12-07
+- 產生時間：2026-12-08T22:06:42+08:00
 - 資料品質：official
 - 來源：富邦富時歐洲ETF證券投資信託基金 官方持股資料
 
 ## 摘要
 
-00709 富邦歐洲 官方資料顯示股票持股 430 檔，股票權重合計約 98.34%，最大持股 ASML NA ASML Holding NV 3.64%，前十大權重 20.19%，HHI 約 0.0080，等效持股數約 125.22 檔。 另有期貨部位約 1.67%，解讀股票權重時需一併留意。
+00709 富邦歐洲 官方資料顯示股票持股 430 檔，股票權重合計約 98.35%，最大持股 ASML NA ASML Holding NV 3.61%，前十大權重 20.14%，HHI 約 0.0080，等效持股數約 125.67 檔。 另有期貨部位約 1.67%，解讀股票權重時需一併留意。
 
 ## 集中度指標
 
 - 成分股檔數：430
-- 股票權重合計：98.34%
+- 股票權重合計：98.35%
 - 期貨權重合計：1.67%
-- 前 10 大權重：20.19%
+- 前 10 大權重：20.14%
 - HHI：0.0080
-- 等效持股數：125.22
+- 等效持股數：125.67
 
 ## 前十大成分股
 
-1. ASML NA ASML Holding NV — 3.64%
-2. ROP SE ROCHE HOLDING AG — 2.38%
+1. ASML NA ASML Holding NV — 3.61%
+2. ROP SE ROCHE HOLDING AG — 2.36%
 3. NOVN SE Novartis AG — 2.06%
-4. SHEL LN SHELL PLC — 2.00%
-5. HSBA LN HSBC Holdings PLC — 2.00%
-6. AZN LN AstraZeneca PLC — 1.99%
-7. NESN SE Nestle SA — 1.88%
-8. SIE GY Siemens AG — 1.47%
-9. SAP GY SAP SE — 1.42%
-10. ALV GY Allianz SE — 1.35%
+4. SHEL LN SHELL PLC — 2.03%
+5. AZN LN AstraZeneca PLC — 1.99%
+6. HSBA LN HSBC Holdings PLC — 1.98%
+7. NESN SE Nestle SA — 1.87%
+8. SIE GY Siemens AG — 1.46%
+9. SAP GY SAP SE — 1.41%
+10. ALV GY Allianz SE — 1.37%
 
 ## Gideon 觀察
 
