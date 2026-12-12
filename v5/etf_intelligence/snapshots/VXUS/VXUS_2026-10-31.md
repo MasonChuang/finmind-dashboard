@@ -1,7 +1,7 @@
 # VXUS Vanguard Total International Stock ETF — ETF Intelligence Report
 
 - 資料日期：2026-10-31
-- 產生時間：2026-12-11T22:07:01+08:00
+- 產生時間：2026-12-12T22:11:09+08:00
 - 來源：Vanguard 官方 profile / portfolio-holding API
 - 費用率：0.05%
 
