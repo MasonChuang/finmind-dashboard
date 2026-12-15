@@ -1,51 +1,51 @@
 # VTI Vanguard Total Stock Market ETF — ETF Intelligence Report
 
-- 資料日期：2026-10-31
-- 產生時間：2026-12-14T22:01:19+08:00
+- 資料日期：2026-11-30
+- 產生時間：2026-12-15T22:02:19+08:00
 - 來源：Vanguard 官方 profile / portfolio-holding API
 - 費用率：0.03%
 
 ## 摘要
 
-VTI 目前 Vanguard 官方股票持股 3475 檔，資料日期 2026-10-31。最大持股 AAPL Apple Inc. 6.91%，前十大權重 33.10%，HHI 約 0.0170，等效持股數約 58.88 檔。 這代表 VTI 雖然是美國全市場 ETF，但目前仍明顯受大型科技股與大型成長股影響。
+VTI 目前 Vanguard 官方股票持股 3448 檔，資料日期 2026-11-30。最大持股 AAPL Apple Inc. 7.30%，前十大權重 32.74%，HHI 約 0.0160，等效持股數約 62.32 檔。 這代表 VTI 雖然是美國全市場 ETF，但目前仍明顯受大型科技股與大型成長股影響。
 
 ## 集中度指標
 
-- 股票持股檔數：3475
-- 股票權重合計：97.89%
-- 最大持股：AAPL Apple Inc. — 6.91%
+- 股票持股檔數：3448
+- 股票權重合計：98.02%
+- 最大持股：AAPL Apple Inc. — 7.30%
 - 台積電權重：0.00%
-- 前 10 大權重：33.10%
-- HHI：0.0170
-- 等效持股數：58.88
+- 前 10 大權重：32.74%
+- HHI：0.0160
+- 等效持股數：62.32
 
 ## 前 20 大成分股
 
-1. AAPL Apple Inc. — 6.91%
-2. NVDA NVIDIA Corp. — 6.43%
-3. MSFT Microsoft Corp. — 5.32%
-4. AMZN Amazon.com Inc. — 3.20%
-5. GOOGL Alphabet Inc. Class A — 2.26%
-6. AVGO Broadcom Inc. — 2.13%
-7. META Facebook Inc. Class A — 1.86%
-8. GOOG Alphabet Inc. Class C — 1.79%
-9. LLY Eli Lilly & Co. — 1.65%
-10. TSLA Tesla Inc. — 1.55%
-11. MU Micron Technology Inc. — 1.37%
-12. BRK B Berkshire Hathaway Inc. Class B — 1.33%
-13. JPM JPMorgan Chase & Co. — 1.23%
-14. AMD Advanced Micro Devices Inc. — 1.13%
-15. XOM ExxonMobil Holdings Corp. — 1.07%
-16. V Visa Inc. Class A — 0.97%
-17. JNJ Johnson & Johnson — 0.90%
-18. WMT Walmart Inc. — 0.74%
-19. ABBV AbbVie Inc. — 0.72%
-20. MA Mastercard Inc. Class A — 0.69%
+1. AAPL Apple Inc. — 7.30%
+2. MSFT Microsoft Corp. — 5.11%
+3. NVDA NVIDIA Corp. — 4.93%
+4. AMZN Amazon.com Inc. — 3.55%
+5. GOOGL Alphabet Inc. Class A — 2.45%
+6. AVGO Broadcom Inc. — 2.18%
+7. META Facebook Inc. Class A — 1.97%
+8. GOOG Alphabet Inc. Class C — 1.93%
+9. LLY Eli Lilly & Co. — 1.67%
+10. TSLA Tesla Inc. — 1.65%
+11. BRK B Berkshire Hathaway Inc. Class B — 1.45%
+12. JPM JPMorgan Chase & Co. — 1.21%
+13. MU Micron Technology Inc. — 1.10%
+14. V Visa Inc. Class A — 1.03%
+15. AMD Advanced Micro Devices Inc. — 0.99%
+16. XOM ExxonMobil Holdings Corp. — 0.95%
+17. JNJ Johnson & Johnson — 0.92%
+18. WMT Walmart Inc. — 0.80%
+19. MA Mastercard Inc. Class A — 0.73%
+20. ABBV AbbVie Inc. — 0.73%
 
 ## 與 VXUS 重疊
 
 - 重疊檔數：4
-- 本 ETF 權重中屬於重疊持股：約 0.16%
+- 本 ETF 權重中屬於重疊持股：約 0.17%
 - VXUS 權重中屬於重疊持股：約 0.15%
 
 ## Gideon 觀察
