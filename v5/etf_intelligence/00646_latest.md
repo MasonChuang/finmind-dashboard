@@ -1,34 +1,34 @@
 # 00646 元大S&P500 — ETF Intelligence Report
 
-- 資料日期：2026-12-28
-- 產生時間：2026-12-29T22:06:59+08:00
+- 資料日期：2026-12-29
+- 產生時間：2026-12-30T22:00:40+08:00
 - 資料品質：official
 - 來源：元大標普500證券投資信託基金 官方持股資料
 
 ## 摘要
 
-00646 元大S&P500 官方資料顯示股票持股 503 檔，股票權重合計約 98.17%，最大持股 AAPL UQ APPLE INC 7.67%，前十大權重 35.86%，HHI 約 0.0189，等效持股數約 53.00 檔。 另有期貨部位約 1.90%，解讀股票權重時需一併留意。
+00646 元大S&P500 官方資料顯示股票持股 503 檔，股票權重合計約 98.16%，最大持股 AAPL UQ APPLE INC 7.69%，前十大權重 35.75%，HHI 約 0.0188，等效持股數約 53.16 檔。 另有期貨部位約 1.90%，解讀股票權重時需一併留意。
 
 ## 集中度指標
 
 - 成分股檔數：503
-- 股票權重合計：98.17%
+- 股票權重合計：98.16%
 - 期貨權重合計：1.90%
-- 前 10 大權重：35.86%
-- HHI：0.0189
-- 等效持股數：53.00
+- 前 10 大權重：35.75%
+- HHI：0.0188
+- 等效持股數：53.16
 
 ## 前十大成分股
 
-1. AAPL UQ APPLE INC — 7.67%
+1. AAPL UQ APPLE INC — 7.69%
 2. MSFT UQ MICROSOFT CORP — 5.29%
-3. NVDA UQ NVIDIA CORP — 5.25%
-4. AMZN UQ AMAZON.COM INC — 4.14%
-5. AVGO UQ BROADCOM INC — 2.96%
-6. GOOGL UQ ALPHABET INC-CL A — 2.62%
-7. META UQ META PLATFORMS INC-CLASS A — 2.48%
-8. GOOG UQ ALPHABET INC-CL C — 2.11%
-9. BRK/B UN BERKSHIRE HATHAWAY INC-CL B — 1.67%
+3. NVDA UQ NVIDIA CORP — 5.20%
+4. AMZN UQ AMAZON.COM INC — 4.16%
+5. AVGO UQ BROADCOM INC — 2.93%
+6. GOOGL UQ ALPHABET INC-CL A — 2.59%
+7. META UQ META PLATFORMS INC-CLASS A — 2.46%
+8. GOOG UQ ALPHABET INC-CL C — 2.08%
+9. BRK/B UN BERKSHIRE HATHAWAY INC-CL B — 1.68%
 10. TSLA UQ TESLA INC — 1.67%
 
 ## Gideon 觀察
